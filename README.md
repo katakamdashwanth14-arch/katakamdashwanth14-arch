@@ -39,6 +39,22 @@ I built a Flask prototype that extracts acoustic features, including signal ener
 | [Incident Response Agent](https://github.com/katakamdashwanth14-arch/incident-response-agent) | Retrieve past incidents to inform a new investigation | React, FastAPI, Hindsight |
 | [Budget Nudge](https://github.com/katakamdashwanth14-arch/budget-nudge) | Track how individual expenses affect a monthly budget | Streamlit, pandas |
 
+<details>
+<summary><strong>Java algorithms · six examples with sample output</strong></summary>
+
+I ran these examples with Java 21 using the inputs included in each program.
+
+| Example | Result |
+| --- | --- |
+| [AVL leaderboard](https://github.com/katakamdashwanth14-arch/avl-gaming-leaderboard) | Top five scores of 80, 70, 60, 50 and 45 |
+| [Patient ID range search](https://github.com/katakamdashwanth14-arch/patient-id-range-search) | Five IDs in the inclusive range 5005–5025 |
+| [Kruskal road network](https://github.com/katakamdashwanth14-arch/kruskal-city-road-network) | Six zones connected by five roads at a total cost of 13 |
+| [Bellman–Ford metro routes](https://github.com/katakamdashwanth14-arch/bellman-ford-metro-routes) | Shortest travel time from CS to E is 7 minutes |
+| [Vehicle ID radix sort](https://github.com/katakamdashwanth14-arch/vehicle-id-radix-sort) | Sorted eight IDs from 143 to 814 |
+| [Longest common subsequence](https://github.com/katakamdashwanth14-arch/lcs-document-comparison) | PROGRAM and PROBLEM share the subsequence PROM of length 4 |
+
+</details>
+
 ## Research interests
 
 I’m exploring how machine learning can guide decisions in communication networks. My [research report](https://github.com/katakamdashwanth14-arch/offline-rl-spectrum-access) covers offline reinforcement learning for IoT spectrum access. My [traffic engineering proposal](https://github.com/katakamdashwanth14-arch/traffic-engineering-proposal) asks whether demand forecasts can help route traffic across an ISP backbone.
